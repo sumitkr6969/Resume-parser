@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Secrets — CRITICAL
+.env
+.env.*
+!.env.example
+
+# IDE / OS (optional but recommended)
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
